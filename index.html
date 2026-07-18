@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bitnium AI | Software Development & AI Solutions Company</title>
+    <meta name="description" content="Bitnium AI is a leading Software Development and AI Solutions company delivering custom software, AI/ML solutions, mobile apps, and cloud services to global clients.">
+    <meta name="keywords" content="software development, AI solutions, machine learning, mobile app development, web development, AI chatbots, cloud devops, Bitnium AI">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Bitnium AI">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Bitnium AI | Software Development & AI Solutions">
+    <meta property="og:description" content="We craft tailored software and AI solutions that align with your business goals, ensuring unmatched value, performance, and growth.">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/logo-icon.png">
+
+    <!-- Google Fonts: Poppins (from bitnium.org) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Particle Background Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- ====================================================
+         NAVIGATION
+    ===================================================== -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <!-- Logo -->
+            <a href="index.html" class="logo" id="logo-link">
+                <img src="assets/logo-icon.png" alt="Bitnium AI Logo" class="logo-img">
+                <span class="logo-text">Bitnium <span class="logo-accent">AI</span></span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="nav-links" id="nav-menu" aria-label="Main Navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active" id="nav-home">Home</a></li>
+                    <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+                    <li><a href="#services" class="nav-link" id="nav-services">Services</a></li>
+                    <li><a href="#technologies" class="nav-link" id="nav-tech">Technologies</a></li>
+                    <li><a href="#process" class="nav-link" id="nav-process">Process</a></li>
+                    <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- CTA + Mobile Toggle -->
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary btn-sm" id="nav-cta-btn">
+                    Get Started Now <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu" aria-expanded="false">
+                    <span class="ham-bar"></span>
+                    <span class="ham-bar"></span>
+                    <span class="ham-bar"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div class="mobile-drawer" id="mobile-drawer">
+            <ul class="mobile-nav-list">
+                <li><a href="index.html" class="mobile-nav-link" id="mob-home">Home</a></li>
+                <li><a href="#about" class="mobile-nav-link" id="mob-about">About</a></li>
+                <li><a href="#services" class="mobile-nav-link" id="mob-services">Services</a></li>
+                <li><a href="#technologies" class="mobile-nav-link" id="mob-tech">Technologies</a></li>
+                <li><a href="#process" class="mobile-nav-link" id="mob-process">Process</a></li>
+                <li><a href="#contact" class="mobile-nav-link" id="mob-contact">Contact</a></li>
+                <li class="mob-cta"><a href="#contact" class="btn btn-primary w-full" id="mob-cta-btn">Get Started
+                        Now</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- ====================================================
+         HERO SECTION — Full-screen slider (3 slides)
+    ===================================================== -->
+    <section class="hero-section" id="hero">
+        <div class="hero-glow-1"></div>
+        <div class="hero-glow-2"></div>
+
+        <!-- Slides Wrapper -->
+        <div class="hero-slider" id="hero-slider">
+
+            <!-- Slide 1 -->
+            <div class="hero-slide active" id="hero-slide-1">
+                <div class="container hero-container">
+                    <div class="hero-content" id="hero-content-1">
+                        <div class="hero-badge">
+                            <span class="pulse"></span>
+                            <span>Next-Gen AI & Software Studio</span>
+                        </div>
+                        <h1 class="hero-title">
+                            Empowering Businesses with <span class="text-green">Intelligent</span> Software <span class="text-yellow">Solutions</span>
+                        </h1>
+                        <p class="hero-desc">
+                            At Bitnium AI, we craft tailored software and AI solutions that align with your business goals, ensuring unmatched value, performance, and growth.
+                        </p>
+                        <ul class="hero-features">
+                            <li><i class="fa-solid fa-check-circle"></i> Custom Software Development</li>
+                            <li><i class="fa-solid fa-check-circle"></i> AI & Machine Learning Solutions</li>
+                            <li><i class="fa-solid fa-check-circle"></i> Scalable Web & Mobile Applications</li>
+                        </ul>
+                        <div class="hero-btns">
+                            <a href="#contact" class="btn btn-primary" id="hero-cta-1">
+                                Get Started Now <i class="fa-solid fa-circle-arrow-right"></i>
+                            </a>
+                            <a href="#services" class="btn btn-outline" id="hero-explore-1">
+                                Explore Services <i class="fa-solid fa-layer-group"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="hero-visual" id="hero-visual">
+                        <div class="hero-globe-wrapper">
+                            <div class="globe-ring globe-ring-1"></div>
+                            <div class="globe-ring globe-ring-2"></div>
+                            <div class="globe-ring globe-ring-3"></div>
+                            <img src="assets/hero-globe.png" alt="AI Neural Network Globe" class="hero-globe-img">
+                            <!-- Floating Cards -->
+                            <div class="float-card float-card-1">
+                                <i class="fa-solid fa-brain icon-green"></i>
+                                <div>
+                                    <strong>AI Engine</strong>
+                                    <span>Active · 99.9%</span>
+                                </div>
+                            </div>
+                            <div class="float-card float-card-2">
+                                <i class="fa-solid fa-code icon-yellow"></i>
+                                <div>
+                                    <strong>500+ Projects</strong>
+                                    <span>Delivered</span>
+                                </div>
+                            </div>
+                            <div class="float-card float-card-3">
+                                <i class="fa-solid fa-star icon-green"></i>
+                                <div>
+                                    <strong>4.9★ Rating</strong>
+                                    <span>Client Score</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="hero-slide" id="hero-slide-2">
+                <div class="container hero-container">
+                    <div class="hero-content" id="hero-content-2">
+                        <div class="hero-badge">
+                            <span class="pulse"></span>
+                            <span>On-Time · Every Time</span>
+                        </div>
+                        <h1 class="hero-title">
+                            Delivering <span class="text-yellow">Excellence</span>, Always <span class="text-green">On
+                                Time</span>
+                        </h1>
+                        <p class="hero-desc">
+                            Our commitment to deadlines ensures your projects are delivered with precision, quality, and efficiency — powered by modern engineering and AI-driven workflows.
+                        </p>
+                        <ul class="hero-features">
+                            <li><i class="fa-solid fa-check-circle"></i> Tailored UI/UX Design</li>
+                            <li><i class="fa-solid fa-check-circle"></i> Meticulous Project Planning</li>
+                            <li><i class="fa-solid fa-check-circle"></i> Agile Development Process</li>
+                        </ul>
+                        <div class="hero-btns">
+                            <a href="#contact" class="btn btn-primary" id="hero-cta-2">
+                                Get Started Now <i class="fa-solid fa-circle-arrow-right"></i>
+                            </a>
+                            <a href="#process" class="btn btn-outline" id="hero-explore-2">
+                                Our Process <i class="fa-solid fa-diagram-project"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="hero-visual hero-visual-slide2">
+                        <div class="hero-globe-wrapper">
+                            <div class="globe-ring globe-ring-1"></div>
+                            <div class="globe-ring globe-ring-2"></div>
+                            <div class="globe-ring globe-ring-3"></div>
+                            <img src="assets/hero-globe.png" alt="AI Delivery Excellence" class="hero-globe-img">
+                            <div class="float-card float-card-1">
+                                <i class="fa-solid fa-clock icon-yellow"></i>
+                                <div>
+                                    <strong>On Schedule</strong>
+                                    <span>100% Guaranteed</span>
+                                </div>
+                            </div>
+                            <div class="float-card float-card-2">
+                                <i class="fa-solid fa-shield-halved icon-green"></i>
+                                <div>
+                                    <strong>QA Verified</strong>
+                                    <span>Every Sprint</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="hero-slide" id="hero-slide-3">
+                <div class="container hero-container">
+                    <div class="hero-content" id="hero-content-3">
+                        <div class="hero-badge">
+                            <span class="pulse"></span>
+                            <span>Smart Technology · Affordable</span>
+                        </div>
+                        <h1 class="hero-title">
+                            Smart Technology. <span class="text-green">Affordable</span> <span class="text-yellow">Solutions</span>.
+                        </h1>
+                        <p class="hero-desc">
+                            We build future-ready software without compromising on budget or quality — combining human expertise with AI-powered efficiency.
+                        </p>
+                        <ul class="hero-features">
+                            <li><i class="fa-solid fa-check-circle"></i> Strategic Cost Optimization</li>
+                            <li><i class="fa-solid fa-check-circle"></i> AI-Accelerated Development</li>
+                            <li><i class="fa-solid fa-check-circle"></i> Quality Assurance Guaranteed</li>
+                        </ul>
+                        <div class="hero-btns">
+                            <a href="#contact" class="btn btn-primary" id="hero-cta-3">
+                                Get Started Now <i class="fa-solid fa-circle-arrow-right"></i>
+                            </a>
+                            <a href="#about" class="btn btn-outline" id="hero-explore-3">
+                                About Us <i class="fa-solid fa-info-circle"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="hero-visual hero-visual-slide3">
+                        <div class="hero-globe-wrapper">
+                            <div class="globe-ring globe-ring-1"></div>
+                            <div class="globe-ring globe-ring-2"></div>
+                            <div class="globe-ring globe-ring-3"></div>
+                            <img src="assets/hero-globe.png" alt="AI Cost Efficiency" class="hero-globe-img">
+                            <div class="float-card float-card-1">
+                                <i class="fa-solid fa-coins icon-yellow"></i>
+                                <div>
+                                    <strong>Cost Optimal</strong>
+                                    <span>No Compromise</span>
+                                </div>
+                            </div>
+                            <div class="float-card float-card-2">
+                                <i class="fa-solid fa-rocket icon-green"></i>
+                                <div>
+                                    <strong>AI-Powered</strong>
+                                    <span>10x Faster Build</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slider Controls -->
+        <div class="hero-controls">
+            <button class="hero-nav-btn hero-prev" id="hero-prev" aria-label="Previous slide">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <div class="hero-dots">
+                <button class="hero-dot active" id="dot-0" aria-label="Slide 1"></button>
+                <button class="hero-dot" id="dot-1" aria-label="Slide 2"></button>
+                <button class="hero-dot" id="dot-2" aria-label="Slide 3"></button>
+            </div>
+            <button class="hero-nav-btn hero-next" id="hero-next" aria-label="Next slide">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- ====================================================
+         ABOUT SECTION
+    ===================================================== -->
+    <section class="section about-section" id="about">
+        <div class="container about-grid">
+            <!-- Visual Side -->
+            <div class="about-visual reveal">
+                <div class="about-diagram">
+                    <div class="diag-ring diag-ring-outer"></div>
+                    <div class="diag-ring diag-ring-mid"></div>
+                    <div class="diag-center">
+                        <i class="fa-solid fa-microchip"></i>
+                        <span>Bitnium AI</span>
+                    </div>
+                    <!-- Orbiting nodes -->
+                    <div class="orbit-node orbit-node-1">
+                        <i class="fa-solid fa-code"></i>
+                        <span>Software</span>
+                    </div>
+                    <div class="orbit-node orbit-node-2">
+                        <i class="fa-solid fa-brain"></i>
+                        <span>AI/ML</span>
+                    </div>
+                    <div class="orbit-node orbit-node-3">
+                        <i class="fa-solid fa-mobile-screen"></i>
+                        <span>Mobile</span>
+                    </div>
+                    <div class="orbit-node orbit-node-4">
+                        <i class="fa-brands fa-cloud"></i>
+                        <span>Cloud</span>
+                    </div>
+                    <!-- SVG lines connecting nodes -->
+                    <svg class="orbit-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="200" cy="200" r="130" fill="none" stroke="rgba(142,202,65,0.15)"
+                            stroke-dasharray="6 4" stroke-width="1" />
+                        <circle cx="200" cy="200" r="80" fill="none" stroke="rgba(244,240,130,0.1)"
+                            stroke-dasharray="4 6" stroke-width="1" />
+                    </svg>
+                </div>
+                <!-- Stats overlay badges -->
+                <div class="about-stat-badge stat-b1 reveal-delay-1">
+                    <span class="stat-num">500+</span>
+                    <span class="stat-label">Projects</span>
+                </div>
+                <div class="about-stat-badge stat-b2 reveal-delay-2">
+                    <span class="stat-num">300+</span>
+                    <span class="stat-label">Clients</span>
+                </div>
+            </div>
+
+            <!-- Content Side -->
+            <div class="about-content reveal-right">
+                <div class="section-tag">ABOUT US</div>
+                <h2 class="section-title">
+                    We Build Software That <span class="text-green">Thinks Ahead</span>
+                </h2>
+                <p class="section-subtitle">Corporate Success</p>
+                <p class="section-desc">
+                    Bitnium AI is a leading Software Development and AI Solutions company that delivers highly qualitative, timely, and cost-effective software, web, and AI-powered services to a wide variety of global clients. We combine deep engineering expertise with modern
+                    AI capabilities to design solutions that don't just meet today's requirements — they scale for tomorrow.
+                </p>
+
+                <div class="about-features">
+                    <div class="about-feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-headset"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h4>24/7 Support</h4>
+                            <p>Always here for you, anytime, any day.</p>
+                        </div>
+                    </div>
+                    <div class="about-feature-card">
+                        <div class="feature-icon feature-icon-yellow">
+                            <i class="fa-solid fa-trophy"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h4>Proven Expertise</h4>
+                            <p>Setting the benchmark in software innovation and applied AI.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="about-closing">
+                    We combine strategic thinking, creative design, and intelligent automation to move your business forward — faster, smarter, and with measurable impact.
+                </p>
+
+                <a href="#contact" class="btn btn-primary" id="about-cta-btn">
+                    Start Your Project <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================
+         TECHNOLOGIES SECTION — Infinite Scroll Strip
+    ===================================================== -->
+    <section class="section tech-section" id="technologies">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-tag">OUR STACK</div>
+                <h2 class="section-title">
+                    Powering Solutions with <span class="text-green">Leading Technologies</span>
+                </h2>
+            </div>
+        </div>
+
+        <!-- Continuous Scroll Strip -->
+        <div class="tech-strip-wrapper">
+            <div class="tech-strip">
+                <div class="tech-strip-inner" id="tech-strip-inner">
+                    <!-- Row 1 (duplicated for infinite scroll) -->
+                    <div class="tech-pill"><i class="fa-brands fa-react"></i> React.js</div>
+                    <div class="tech-pill"><i class="fa-brands fa-node-js"></i> Node.js</div>
+                    <div class="tech-pill"><i class="fa-solid fa-a"></i> Angular</div>
+                    <div class="tech-pill"><i class="fa-solid fa-mobile-screen"></i> Flutter</div>
+                    <div class="tech-pill"><i class="fa-brands fa-python"></i> Python</div>
+                    <div class="tech-pill"><i class="fa-solid fa-brain"></i> TensorFlow</div>
+                    <div class="tech-pill"><i class="fa-solid fa-fire"></i> Firebase</div>
+                    <div class="tech-pill"><i class="fa-brands fa-laravel"></i> Laravel</div>
+                    <div class="tech-pill"><i class="fa-solid fa-database"></i> PostgreSQL</div>
+                    <div class="tech-pill"><i class="fa-brands fa-aws"></i> AWS Cloud</div>
+                    <div class="tech-pill"><i class="fa-solid fa-robot"></i> OpenAI API</div>
+                    <div class="tech-pill"><i class="fa-brands fa-docker"></i> Docker</div>
+                    <!-- Duplicate for seamless loop -->
+                    <div class="tech-pill"><i class="fa-brands fa-react"></i> React.js</div>
+                    <div class="tech-pill"><i class="fa-brands fa-node-js"></i> Node.js</div>
+                    <div class="tech-pill"><i class="fa-solid fa-a"></i> Angular</div>
+                    <div class="tech-pill"><i class="fa-solid fa-mobile-screen"></i> Flutter</div>
+                    <div class="tech-pill"><i class="fa-brands fa-python"></i> Python</div>
+                    <div class="tech-pill"><i class="fa-solid fa-brain"></i> TensorFlow</div>
+                    <div class="tech-pill"><i class="fa-solid fa-fire"></i> Firebase</div>
+                    <div class="tech-pill"><i class="fa-brands fa-laravel"></i> Laravel</div>
+                    <div class="tech-pill"><i class="fa-solid fa-database"></i> PostgreSQL</div>
+                    <div class="tech-pill"><i class="fa-brands fa-aws"></i> AWS Cloud</div>
+                    <div class="tech-pill"><i class="fa-solid fa-robot"></i> OpenAI API</div>
+                    <div class="tech-pill"><i class="fa-brands fa-docker"></i> Docker</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tech Cards Grid -->
+        <div class="container">
+            <div class="tech-cards-grid reveal">
+                <div class="tech-card" id="tech-react">
+                    <i class="fa-brands fa-react"></i>
+                    <span>React.js</span>
+                </div>
+                <div class="tech-card" id="tech-node">
+                    <i class="fa-brands fa-node-js"></i>
+                    <span>Node.js</span>
+                </div>
+                <div class="tech-card" id="tech-python">
+                    <i class="fa-brands fa-python"></i>
+                    <span>Python</span>
+                </div>
+                <div class="tech-card" id="tech-laravel">
+                    <i class="fa-brands fa-laravel"></i>
+                    <span>Laravel</span>
+                </div>
+                <div class="tech-card" id="tech-db">
+                    <i class="fa-solid fa-database"></i>
+                    <span>SQL/NoSQL</span>
+                </div>
+                <div class="tech-card" id="tech-docker">
+                    <i class="fa-brands fa-docker"></i>
+                    <span>Docker</span>
+                </div>
+                <div class="tech-card" id="tech-aws">
+                    <i class="fa-brands fa-aws"></i>
+                    <span>AWS Cloud</span>
+                </div>
+                <div class="tech-card" id="tech-openai">
+                    <i class="fa-solid fa-robot"></i>
+                    <span>OpenAI API</span>
+                </div>
+                <div class="tech-card" id="tech-flutter">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                    <span>Flutter</span>
+                </div>
+                <div class="tech-card" id="tech-tf">
+                    <i class="fa-solid fa-brain"></i>
+                    <span>TensorFlow</span>
+                </div>
+                <div class="tech-card" id="tech-firebase">
+                    <i class="fa-solid fa-fire"></i>
+                    <span>Firebase</span>
+                </div>
+                <div class="tech-card" id="tech-angular">
+                    <i class="fa-solid fa-a"></i>
+                    <span>Angular</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================
+         SERVICES SECTION — 8 Card Grid
+    ===================================================== -->
+    <section class="section services-section" id="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-tag">FEATURED SERVICES</div>
+                <h2 class="section-title">
+                    Explore Our Standout Solutions Designed to <span class="text-yellow">Elevate</span> Your Business
+                </h2>
+                <p class="section-desc text-center">
+                    From custom software to AI automation — we deliver engineering excellence across every domain.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card reveal" id="svc-web-dev">
+                    <div class="service-number">01</div>
+                    <div class="service-icon"><i class="fa-solid fa-globe"></i></div>
+                    <h3>Web Development</h3>
+                    <p>We build fast, secure, and scalable web applications tailored to your business logic — from marketing sites to complex SaaS platforms.</p>
+                    <a href="#contact" class="service-link" id="svc-link-1">Learn More <i
+                            class="fa-solid fa-arrow-right"></i></a>
+                    <div class="card-glow"></div>
+                </div>
+
+                <div class="service-card reveal reveal-delay-1" id="svc-soft-dev">
+                    <div class="service-number">02</div>
+                    <div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3>Software Development</h3>
+                    <p>Custom software engineered around your exact workflow — enterprise systems, internal tools, and product platforms built to last.</p>
+                    <a href="#contact" class="service-link" id="svc-link-2">Learn More <i
+                            class="fa-solid fa-arrow-right"></i></a>
+                    <div class="card-glow"></div>
+                </div>
+
+                <div class="service-card reveal reveal-delay-2" id="svc-mobile">
+                    <div class="service-number">03</div>
+                    <div class="service-icon service-icon-yellow"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <h3>Mobile App Development</h3>
+                    <p>Our mobile team builds high-performance iOS, Android, and cross-platform apps with intuitive UX and rock-solid backends.</p>
+                    <a href="#contact" class="service-link" id="svc-link-3">Learn More <i
+                            class="fa-solid fa-arrow-right"></i></a>
+                    <div class="card-glow card-glow-yellow"></div>
+                </div>
+
+                <div class="service-card reveal" id="svc-ai">
+                    <div class="service-number">04</div>
+                    <div class="service-icon"><i class="fa-solid fa-brain"></i></div>
+                    <h3>AI & Machine Learning</h3>
+                    <p>We design and deploy custom AI models, predictive systems, and intelligent automation that turn your data into a competitive advantage.</p>
+                    <a href="#contact" class="service-link" id="svc-link-4">Learn More <i
+                            class="fa-solid fa-arrow-right"></i></a>
+                    <div class="card-glow"></div>
+                </div>
+
+                <div class="service-card reveal reveal-delay-1" id="svc-chatbot">
+                    <div class="service-number">05</div>
+                    <div class="service-icon service-icon-yellow"><i class="fa-solid fa-comments"></i></div>
+                    <h3>AI Chatbots & Assistants</h3>
+                    <p>Conversational AI agents that handle support, sales, and internal operations — trained on your business, available around the clock.</p>
+                    <a href="#contact" class="service-link" id="svc-link-5">Learn More <i
+                            class="fa-solid fa-arrow-right"></i></a>
+                    <div class="card-glow card-glow-yellow"></div>
+                </div>
+
+                <div class="service-card reveal reveal-delay-2" id="svc-uiux">
+                    <div class="service-number">06</div>
+                    <div class="service-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+                    <h3>UI/UX Design</h3>
+                    <p>Interfaces engineered around real user behavior — clean, intuitive, and built to convert. Every pixel serves a purpose.</p>
+                    <a href="#contact" class="service-link" id="svc-link-6">Learn More <i
+                            class="fa-solid fa-arrow-right"></i></a>
+                    <div class="card-glow"></div>
+                </div>
+
+                <div class="service-card reveal" id="svc-cloud">
+                    <div class="service-number">07</div>
+                    <div class="service-icon service-icon-yellow"><i class="fa-solid fa-cloud"></i></div>
+                    <h3>Cloud & DevOps</h3>
+                    <p>Scalable infrastructure, CI/CD pipelines, and cloud architecture that keeps your product fast and reliable as you grow.</p>
+                    <a href="#contact" class="service-link" id="svc-link-7">Learn More <i
+                            class="fa-solid fa-arrow-right"></i></a>
+                    <div class="card-glow card-glow-yellow"></div>
+                </div>
+
+                <div class="service-card reveal reveal-delay-1" id="svc-api">
+                    <div class="service-number">08</div>
+                    <div class="service-icon"><i class="fa-solid fa-plug"></i></div>
+                    <h3>API & Systems Integration</h3>
+                    <p>We connect your software ecosystem — third-party APIs, internal systems, and AI services — into one seamless pipeline.</p>
+                    <a href="#contact" class="service-link" id="svc-link-8">Learn More <i
+                            class="fa-solid fa-arrow-right"></i></a>
+                    <div class="card-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================
+         WHY CHOOSE US SECTION
+    ===================================================== -->
+    <section class="section why-section" id="why-us">
+        <div class="container">
+            <div class="why-grid">
+                <!-- Left Content -->
+                <div class="why-content reveal">
+                    <div class="section-tag">WHY CHOOSE US</div>
+                    <h2 class="section-title">
+                        Why Businesses Trust <span class="text-green">Bitnium AI</span>
+                    </h2>
+                    <p class="section-desc">
+                        From software architecture to AI integration and marketing strategy — we perform deep research to uncover insights into your industry and turn them into a working advantage.
+                    </p>
+
+                    <div class="why-reasons">
+                        <div class="why-reason-item" id="why-1">
+                            <div class="why-reason-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                            <div>
+                                <h4>On-Time Delivery</h4>
+                                <p>Off-the-shelf software rarely fits unique needs. At Bitnium AI, we design every solution around a deep understanding of your requirements — and deliver it on schedule.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="why-reason-item" id="why-2">
+                            <div class="why-reason-icon why-icon-yellow"><i class="fa-solid fa-hand-holding-dollar"></i>
+                            </div>
+                            <div>
+                                <h4>Budget-Friendly Solutions</h4>
+                                <p>We prioritize efficiency and invest in the right tools and AI-driven processes to deliver projects within your budget, without compromising quality.</p>
+                            </div>
+                        </div>
+                        <div class="why-reason-item" id="why-3">
+                            <div class="why-reason-icon"><i class="fa-solid fa-award"></i></div>
+                            <div>
+                                <h4>Attention to Service</h4>
+                                <p>Simple, innovative thinking leads to the right solutions. We focus on strategy, creativity, and integration to meet every client's specific needs.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#contact" class="btn btn-primary" id="why-cta-btn">
+                        Start Your Journey <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Right Image / Visual -->
+                <div class="why-visual reveal-right">
+                    <div class="why-visual-inner">
+                        <div class="why-img-circle">
+                            <div class="why-img-ring ring-1"></div>
+                            <div class="why-img-ring ring-2"></div>
+                            <div class="why-center-icon">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                        </div>
+                        <div class="why-feature-badges">
+                            <div class="why-badge badge-1" id="why-badge-1">
+                                <i class="fa-solid fa-check-circle"></i> Trusted by 300+ Clients
+                            </div>
+                            <div class="why-badge badge-2" id="why-badge-2">
+                                <i class="fa-solid fa-rocket"></i> AI-Powered Workflows
+                            </div>
+                            <div class="why-badge badge-3" id="why-badge-3">
+                                <i class="fa-solid fa-star"></i> 4.8★ Average Rating
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================
+         STATS BAR
+    ===================================================== -->
+    <section class="stats-section" id="stats">
+        <div class="container stats-grid">
+            <div class="stat-item reveal" id="stat-1">
+                <div class="stat-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                <h3 class="stat-number" data-target="500">0</h3>
+                <span class="stat-suffix">+</span>
+                <p class="stat-label">Total Projects Completed</p>
+            </div>
+            <div class="stat-item reveal reveal-delay-1" id="stat-2">
+                <div class="stat-icon stat-icon-yellow"><i class="fa-solid fa-users"></i></div>
+                <h3 class="stat-number" data-target="300">0</h3>
+                <span class="stat-suffix">+</span>
+                <p class="stat-label">Satisfied Active Clients</p>
+            </div>
+            <div class="stat-item reveal reveal-delay-2" id="stat-3">
+                <div class="stat-icon"><i class="fa-solid fa-star"></i></div>
+                <h3 class="stat-number" data-target="4" data-decimal=".8">0</h3>
+                <span class="stat-suffix">★</span>
+                <p class="stat-label">Average Client Rating</p>
+            </div>
+            <div class="stat-item reveal reveal-delay-3" id="stat-4">
+                <div class="stat-icon stat-icon-yellow"><i class="fa-solid fa-robot"></i></div>
+                <h3 class="stat-number" data-target="50">0</h3>
+                <span class="stat-suffix">+</span>
+                <p class="stat-label">AI Models & Automations Deployed</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================
+         WORKING PROCESS SECTION
+    ===================================================== -->
+    <section class="section process-section" id="process">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-tag">OUR WORKING PROCESS</div>
+                <h2 class="section-title">
+                    Our <span class="text-yellow">Working</span> Steps
+                </h2>
+                <p class="section-desc text-center">
+                    At Bitnium AI, we follow a systematic and transparent approach to ensure every project is handled efficiently and delivers the best results.
+                </p>
+            </div>
+
+            <div class="process-grid">
+                <!-- Step 1 -->
+                <div class="process-step reveal" id="step-1">
+                    <div class="step-connector"></div>
+                    <div class="step-badge">01</div>
+                    <div class="step-card">
+                        <div class="step-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+                        <h3>Understanding Your Needs</h3>
+                        <p>We begin with in-depth discussions to understand your business objectives, technical challenges, and long-term vision, so every solution we design is aligned with your goals.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="process-step reveal reveal-delay-1" id="step-2">
+                    <div class="step-connector"></div>
+                    <div class="step-badge step-badge-yellow">02</div>
+                    <div class="step-card step-card-alt">
+                        <div class="step-icon step-icon-yellow"><i class="fa-solid fa-pencil-ruler"></i></div>
+                        <h3>Strategic Planning & Design</h3>
+                        <p>Our team creates a comprehensive strategy — wireframes, prototypes, architecture, and AI model planning where relevant — to define the project scope and keep everything on track.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="process-step reveal reveal-delay-2" id="step-3">
+                    <div class="step-connector"></div>
+                    <div class="step-badge">03</div>
+                    <div class="step-card">
+                        <div class="step-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>Development, Testing & AI Integration</h3>
+                        <p>We build, integrate AI capabilities where needed, and rigorously test every feature to ensure the final product meets the highest standards of performance and reliability.</p>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="process-step reveal reveal-delay-3" id="step-4">
+                    <div class="step-badge step-badge-yellow">04</div>
+                    <div class="step-card step-card-alt">
+                        <div class="step-icon step-icon-yellow"><i class="fa-solid fa-rocket"></i></div>
+                        <h3>Deployment & Ongoing Support</h3>
+                        <p>We launch your product and stay on as a long-term partner — monitoring performance, maintaining infrastructure, and improving your systems over time.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================
+         CLIENTS SECTION — Logo Strip
+    ===================================================== -->
+    <section class="clients-section" id="clients">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="clients-tagline">Trusted by businesses across industries</p>
+            </div>
+            <div class="clients-strip reveal">
+                <div class="client-logo" id="client-1">
+                    <i class="fa-brands fa-google"></i><span>TechCorp</span>
+                </div>
+                <div class="client-logo" id="client-2">
+                    <i class="fa-brands fa-microsoft"></i><span>DataVision</span>
+                </div>
+                <div class="client-logo" id="client-3">
+                    <i class="fa-brands fa-amazon"></i><span>CloudBase</span>
+                </div>
+                <div class="client-logo" id="client-4">
+                    <i class="fa-brands fa-salesforce"></i><span>SalesEdge</span>
+                </div>
+                <div class="client-logo" id="client-5">
+                    <i class="fa-brands fa-slack"></i><span>ConnectHub</span>
+                </div>
+                <div class="client-logo" id="client-6">
+                    <i class="fa-brands fa-stripe"></i><span>PaySmart</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================
+         TESTIMONIALS SECTION
+    ===================================================== -->
+    <section class="section testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="testimonials-header reveal">
+                <div class="section-tag">CLIENT TESTIMONIALS</div>
+                <h2 class="section-title">
+                    What Our Clients <span class="text-green">Say About Us</span>
+                </h2>
+                <div class="rating-row">
+                    <div class="rating-badge" id="avg-rating-badge">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                        <span>4.9 Avg. Client Rating</span>
+                    </div>
+                    <div class="rating-badge rating-green" id="satisfaction-badge">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>100% Client Satisfaction Guarantee</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonials Slider -->
+            <div class="testimonials-slider-wrapper">
+                <div class="testimonials-track" id="testimonials-track">
+                    <!-- Card 1 -->
+                    <div class="testimonial-card" id="testi-1">
+                        <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                        <p>"Bitnium AI exceeded our expectations with their web development and AI integration. Their team was highly professional and delivered our project on time, perfectly tailored to our needs."
+                        </p>
+                        <div class="testi-author">
+                            <div class="testi-avatar" style="background: linear-gradient(135deg, #8eca41, #1db954);">
+                                <span>AK</span>
+                            </div>
+                            <div>
+                                <strong>Aryan Kumar</strong>
+                                <span>CTO, TechVenture India</span>
+                            </div>
+                        </div>
+                        <div class="testi-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="testimonial-card" id="testi-2">
+                        <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                        <p>"Working with Bitnium AI has been a game-changer for our business. Their AI-powered automation cut our manual workload significantly, and results were visible within weeks."
+                        </p>
+                        <div class="testi-author">
+                            <div class="testi-avatar" style="background: linear-gradient(135deg, #f4f082, #c5c269);">
+                                <span>SP</span>
+                            </div>
+                            <div>
+                                <strong>Sarah Peterson</strong>
+                                <span>COO, DataStream Corp</span>
+                            </div>
+                        </div>
+                        <div class="testi-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="testimonial-card" id="testi-3">
+                        <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                        <p>"We approached Bitnium AI for a custom mobile app with AI features, and they delivered a fast, user-friendly product. Their attention to detail was outstanding."</p>
+                        <div class="testi-author">
+                            <div class="testi-avatar" style="background: linear-gradient(135deg, #8eca41, #00a040);">
+                                <span>RM</span>
+                            </div>
+                            <div>
+                                <strong>Rajesh Menon</strong>
+                                <span>Founder, MobileFlex</span>
+                            </div>
+                        </div>
+                        <div class="testi-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="testimonial-card" id="testi-4">
+                        <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                        <p>"Their software architecture and cloud setup gave us the scalability we needed to grow. Communication was seamless throughout the project."</p>
+                        <div class="testi-author">
+                            <div class="testi-avatar" style="background: linear-gradient(135deg, #f4f082, #f4a44a);">
+                                <span>LC</span>
+                            </div>
+                            <div>
+                                <strong>Laura Chen</strong>
+                                <span>VP Engineering, CloudScale</span>
+                            </div>
+                        </div>
+                        <div class="testi-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="testimonial-card" id="testi-5">
+                        <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                        <p>"Bitnium AI helped us build an AI chatbot that now handles most of our customer queries. It paid for itself within the first quarter."</p>
+                        <div class="testi-author">
+                            <div class="testi-avatar" style="background: linear-gradient(135deg, #8eca41, #2980b9);">
+                                <span>MR</span>
+                            </div>
+                            <div>
+                                <strong>Mohammed Rashid</strong>
+                                <span>CEO, CustomerFirst AI</span>
+                            </div>
+                        </div>
+                        <div class="testi-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Controls -->
+                <div class="testi-controls">
+                    <button class="testi-btn" id="testi-prev" aria-label="Previous testimonial">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </button>
+                    <div class="testi-dots" id="testi-dots"></div>
+                    <button class="testi-btn" id="testi-next" aria-label="Next testimonial">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================
+         CTA BANNER SECTION
+    ===================================================== -->
+    <section class="cta-section" id="cta">
+        <div class="cta-glow"></div>
+        <div class="container cta-container reveal">
+            <div class="cta-content">
+                <div class="section-tag">READY TO BUILD?</div>
+                <h2 class="cta-title">
+                    Ready to Build Something <span class="text-green">Intelligent</span>?
+                </h2>
+                <p class="cta-desc">
+                    Let's turn your idea into a scalable, AI-powered product.
+                </p>
+                <div class="cta-btns">
+                    <a href="#contact" class="btn btn-primary btn-lg" id="cta-main-btn">
+                        Get Started Now <i class="fa-solid fa-circle-arrow-right"></i>
+                    </a>
+                    <a href="#services" class="btn btn-outline btn-lg" id="cta-services-btn">
+                        View Services <i class="fa-solid fa-layer-group"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="cta-visual">
+                <div class="cta-orb"></div>
+                <div class="cta-orb cta-orb-2"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================
+         CONTACT SECTION
+    ===================================================== -->
+    <section class="section contact-section" id="contact">
+        <div class="container contact-grid">
+            <!-- Info Side -->
+            <div class="contact-info reveal">
+                <div class="section-tag">GET IN TOUCH</div>
+                <h2 class="section-title">
+                    Start Your <span class="text-green">AI Journey</span> Today
+                </h2>
+                <p class="section-desc">
+                    Ready to build custom software, AI solutions, or integrate intelligent automation? Fill out the brief below and our team will respond within 24 hours.
+                </p>
+
+                <div class="contact-methods">
+                    <div class="contact-method" id="contact-email">
+                        <div class="contact-method-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <strong>Email Us</strong>
+                            <p>info@Bitniumai.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-method" id="contact-phone">
+                        <div class="contact-method-icon contact-icon-yellow"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <strong>Call Us</strong>
+                            <p>+91 81380 00410</p>
+                        </div>
+                    </div>
+                    <div class="contact-method" id="contact-address">
+                        <div class="contact-method-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                        <div>
+                            <strong>Our Office</strong>
+                            <p>Arya Bhangy Business Center, NH544, Kalamassery, Kochi, Kerala</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-social">
+                    <a href="#" class="social-btn" id="social-fb" aria-label="Facebook"><i
+                            class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-btn" id="social-tw" aria-label="Twitter/X"><i
+                            class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="social-btn social-btn-yellow" id="social-ig" aria-label="Instagram"><i
+                            class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-btn" id="social-li" aria-label="LinkedIn"><i
+                            class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <!-- Form Side -->
+            <div class="contact-form-wrapper reveal-right">
+                <form class="contact-form" id="contact-form">
+                    <div class="form-row-2">
+                        <div class="form-group">
+                            <label for="f-name">Full Name</label>
+                            <div class="input-wrap">
+                                <i class="fa-solid fa-user"></i>
+                                <input type="text" id="f-name" name="name" placeholder="John Doe" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="f-email">Email Address</label>
+                            <div class="input-wrap">
+                                <i class="fa-solid fa-envelope"></i>
+                                <input type="email" id="f-email" name="email" placeholder="john@company.com" required>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-row-2">
+                        <div class="form-group">
+                            <label for="f-service">Service Needed</label>
+                            <div class="input-wrap">
+                                <i class="fa-solid fa-bars-progress"></i>
+                                <select id="f-service" name="service" required>
+                                    <option value="" disabled selected>Select a service</option>
+                                    <option value="web-dev">Web Development</option>
+                                    <option value="software">Software Development</option>
+                                    <option value="mobile">Mobile App Development</option>
+                                    <option value="ai-ml">AI & Machine Learning</option>
+                                    <option value="chatbot">AI Chatbots</option>
+                                    <option value="uiux">UI/UX Design</option>
+                                    <option value="cloud">Cloud & DevOps</option>
+                                    <option value="api">API Integration</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="f-budget">Project Budget</label>
+                            <div class="input-wrap">
+                                <i class="fa-solid fa-money-bill-wave"></i>
+                                <select id="f-budget" name="budget" required>
+                                    <option value="" disabled selected>Select budget range</option>
+                                    <option value="5-15k">$5,000 – $15,000</option>
+                                    <option value="15-30k">$15,000 – $30,000</option>
+                                    <option value="30-50k">$30,000 – $50,000</option>
+                                    <option value="50k+">$50,000+</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="f-message">Project Details</label>
+                        <div class="input-wrap">
+                            <i class="fa-solid fa-pen-nib textarea-i"></i>
+                            <textarea id="f-message" name="message" rows="5" placeholder="Tell us about your project goals, features, and timeline..." required></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                        <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                    <div id="form-feedback" class="form-feedback"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================
+         FOOTER
+    ===================================================== -->
+    <footer class="footer" id="footer">
+        <!-- Marquee Banner -->
+        <div class="footer-marquee">
+            <div class="marquee-inner">
+                <span>// WEB DEVELOPMENT // MOBILE APPS // AI &amp; ML SOLUTIONS // AI CHATBOTS // CLOUD &amp; DEVOPS //
+                    SOFTWARE DEVELOPMENT // UI/UX DESIGN // API INTEGRATION //&nbsp;</span>
+                <span>// WEB DEVELOPMENT // MOBILE APPS // AI &amp; ML SOLUTIONS // AI CHATBOTS // CLOUD &amp; DEVOPS //
+                    SOFTWARE DEVELOPMENT // UI/UX DESIGN // API INTEGRATION //&nbsp;</span>
+            </div>
+        </div>
+
+        <div class="container footer-grid">
+            <!-- Brand Col -->
+            <div class="footer-col footer-brand">
+                <a href="index.html" class="footer-logo" id="footer-logo">
+                    <img src="assets/logo-icon.png" alt="Bitnium AI" class="logo-img-sm">
+                    <span class="logo-text">Bitnium <span class="logo-accent">AI</span></span>
+                </a>
+                <p class="footer-brand-desc">
+                    Bitnium AI is your trusted partner for software development, AI solutions, and digital innovation. Dedicated to delivering excellence, we help businesses thrive in an AI-driven world. Let's build a smarter future together.
+                </p>
+                <div class="footer-social">
+                    <a href="#" class="social-btn" id="ft-fb" aria-label="Facebook"><i
+                            class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-btn" id="ft-tw" aria-label="Twitter"><i
+                            class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="social-btn social-btn-yellow" id="ft-ig" aria-label="Instagram"><i
+                            class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-btn" id="ft-li" aria-label="LinkedIn"><i
+                            class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <!-- Company Col -->
+            <div class="footer-col">
+                <h4 class="footer-col-title">Company</h4>
+                <ul class="footer-links">
+                    <li><a href="#about" id="ft-about">About Us</a></li>
+                    <li><a href="#services" id="ft-services">Services</a></li>
+                    <li><a href="#technologies" id="ft-tech">Technologies</a></li>
+                    <li><a href="#" id="ft-careers">Careers</a></li>
+                    <li><a href="#contact" id="ft-contact">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Services Col -->
+            <div class="footer-col">
+                <h4 class="footer-col-title">Services</h4>
+                <ul class="footer-links">
+                    <li><a href="#services" id="ft-svc-web">Web Development</a></li>
+                    <li><a href="#services" id="ft-svc-soft">Software Development</a></li>
+                    <li><a href="#services" id="ft-svc-mob">Mobile Apps</a></li>
+                    <li><a href="#services" id="ft-svc-ai">AI &amp; ML Solutions</a></li>
+                    <li><a href="#services" id="ft-svc-chat">AI Chatbots</a></li>
+                    <li><a href="#services" id="ft-svc-cloud">Cloud &amp; DevOps</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Col -->
+            <div class="footer-col">
+                <h4 class="footer-col-title">Contact</h4>
+                <ul class="footer-contact">
+                    <li><i class="fa-solid fa-map-location-dot"></i> Arya Bhangy Business Center, NH544, Kalamassery, Kochi, Kerala</li>
+                    <li><i class="fa-solid fa-phone"></i> +91 81380 00410</li>
+                    <li><i class="fa-solid fa-envelope"></i> info@Bitniumai.com</li>
+                </ul>
+                <!-- Newsletter -->
+                <div class="footer-newsletter">
+                    <h5>Subscribe to Updates</h5>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <input type="email" id="newsletter-email" placeholder="Enter your email" required>
+                        <button type="submit" id="newsletter-btn" aria-label="Subscribe"><i
+                                class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                    <div id="newsletter-feedback" class="newsletter-feedback"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 Bitnium AI. All Rights Reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#" id="ft-privacy">Privacy Policy</a>
+                    <a href="#" id="ft-terms">Terms of Service</a>
+                    <a href="#" id="ft-faq">FAQs</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top-btn" id="scroll-top-btn" aria-label="Scroll to top">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <!-- GSAP (GreenSock Animation Platform) and ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <!-- Main JavaScript -->
+    <script src="main.js"></script>
+</body>
+
+</html>
